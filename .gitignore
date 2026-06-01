@@ -1,0 +1,51 @@
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# .gitignore — Document Intelligence Pipeline
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+# ── SECRETS — NEVER COMMIT THESE ─────────────────────────────────────────────
+.env
+.env.local
+.env.production
+.env.*
+
+# ── VIRTUAL ENVIRONMENT ───────────────────────────────────────────────────────
+# .venv is your local Python environment — huge folder, never commit it.
+# Anyone cloning the project runs: pip install -r requirements.txt
+.venv/
+venv/
+env/
+ENV/
+
+# ── PYTHON CACHE ──────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# ── STREAMLIT ─────────────────────────────────────────────────────────────────
+.streamlit/secrets.toml
+
+# ── UPLOADED FILES & TEMP FILES ───────────────────────────────────────────────
+# Temporary PDFs created during pipeline processing
+*.tmp
+temp/
+tmp/
+
+# ── TEST ARTIFACTS ────────────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ── IDE & OS FILES ────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── BUILD ARTIFACTS ───────────────────────────────────────────────────────────
+dist/
+build/
+*.egg-info/
